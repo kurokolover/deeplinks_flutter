@@ -2,6 +2,8 @@
 
 «Сумки» — учебный каталог Chanel Classic Flap и Hermès Birkin 30 для iOS. По ссылке из сообщения можно сразу открыть карточку конкретной сумки. Если артикула нет, приложение показывает сообщение и предлагает вернуться в каталог.
 
+[Презентация «Диплинки во Flutter» (PDF)](docs/deeplinks.pdf)
+
 ## Запуск на iPhone Duo
 
 Понадобятся macOS, Flutter 3.50.1 и Xcode с iOS Simulator. Открой iPhone Duo в Xcode → Open Developer Tool → Device Hub и дождись домашнего экрана. На другом симуляторе iPhone шаги те же.
